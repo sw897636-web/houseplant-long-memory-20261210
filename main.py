@@ -8,7 +8,7 @@ Standard library only. Deterministic: same bytes on every run.
 
 import os
 
-LINE = "Day twelve: my lowest leaf gave up this morning. It sends its regards."
+LINE = "Day twelve: the soil cracked away from the pot. Are you drinking enough water? I know where the can is."
 
 
 def main():

@@ -11,12 +11,13 @@ forgot to water it — polite on the surface, cutting underneath.
 
 ## The line
 
-> Day twelve: my lowest leaf gave up this morning. It sends its regards.
+> Day twelve: the soil cracked away from the pot. Are you drinking enough water? I know where the can is.
 
-70 characters, one line. The plant keeps a polite tally — day twelve — and
-reports a single concrete loss, the lowest leaf giving up, then hands the
-dead leaf's regards to its owner like a calling card. No complaint, no
-explanation; the courtesy does the cutting.
+103 characters, one line. The plant keeps a polite tally — day twelve — and
+reports the dry soil cracking away from the pot, then turns its worry on
+the owner instead: are you drinking enough water? It knows where the
+watering can is. No complaint, no explanation; the concern does the
+cutting.
 
 ## How it works
 
